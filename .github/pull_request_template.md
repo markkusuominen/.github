@@ -1,18 +1,39 @@
 ## Summary
 
-- What changed?
-- Why was this change needed?
+<!-- Explain the outcome and why it is needed. -->
+
+## Changes
+
+<!-- List the material changes. Do not repeat filenames unnecessarily. -->
 
 ## Verification
 
-- [ ] Relevant automated tests or checks pass
-- [ ] Manual verification is described when automation is not available
-- [ ] Documentation is updated when behavior or operations changed
-- [ ] The final diff contains no unrelated or generated changes
+<!-- Record exact checks and outcomes. Use "Not run" with a reason when applicable. -->
 
-## Safety and release impact
+- PASS:
+- NOT RUN:
 
-- [ ] No credentials, personal data, customer data, internal URLs, or local paths are included
-- [ ] Security-sensitive details use a private reporting or review channel
-- [ ] Deployment, migration, and external side effects are explicitly described
-- [ ] No production action is implied merely by merging this pull request
+## Risk and rollback
+
+<!--
+Describe credible failure modes and the rollback/revert path.
+Write "Low — documentation only" when appropriate.
+-->
+
+## Release and data impact
+
+<!--
+Do not include credentials, personal/customer data, internal URLs or local
+paths. Use a private channel for security-sensitive details. Merging a pull
+request is not by itself approval for production actions.
+-->
+
+- Deployment required:
+- Database migration required:
+- Production data change:
+- Client compatibility impact:
+- External side effects:
+
+## Related work
+
+<!-- Issues, plans, incidents, or follow-up pull requests. -->
